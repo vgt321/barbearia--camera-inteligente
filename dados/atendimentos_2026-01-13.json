@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "data": "2026-01-13",
+        "hora_entrada": "19:57:23",
+        "hora_saida": "19:57:25",
+        "duracao_minutos": 0.02
+    },
+    {
+        "id": 2,
+        "data": "2026-01-13",
+        "hora_entrada": "19:57:26",
+        "hora_saida": "19:57:26",
+        "duracao_minutos": 0.01
+    },
+    {
+        "id": 3,
+        "data": "2026-01-13",
+        "hora_entrada": "19:58:20",
+        "hora_saida": "19:58:22",
+        "duracao_minutos": 0.02
+    },
+    {
+        "id": 4,
+        "data": "2026-01-13",
+        "hora_entrada": "20:09:23",
+        "hora_saida": "20:09:25",
+        "duracao_minutos": 0.03
+    },
+    {
+        "id": 5,
+        "data": "2026-01-13",
+        "hora_entrada": "20:09:27",
+        "hora_saida": "20:09:28",
+        "duracao_minutos": 0.02
+    }
+]
